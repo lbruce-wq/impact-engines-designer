@@ -172,8 +172,8 @@ The expression defines the value of the variable.
 
 ### Files
 
-- All Survey Solutions functions where a file upload is required should use a `.tab` (tab-delimited file), not a `.csv`.
-- Guide users on this where appropriate.
+- Check the template and accepted formats for the specific upload. Categories offers XLSX and TAB templates.
+- When a TAB template is required, save a tab-delimited file with the expected headers and extension. A CSV uses a different delimiter.
 
 ### Lookup tables
 
@@ -316,46 +316,36 @@ This:
 - enables filtering capabilities such as `F S2Q04 >= 18`
 - requires different syntax for accessing roster data
 
-First, extract the rowcode:
+For a roster-bound selection, create a numeric variable named `RESPONDENT_INT` with this expression.
 
 ```csharp
-RESPONDENT[0] -> RESPONDENT_INT
+RESPONDENT[0]
 ```
 
-Then access roster data:
+### Key syntax differences
+
+Use the rowcode directly for roster fields. Set `RESPONDENT_SEX` to
 
 ```csharp
 HHROSTER[(int)RESPONDENT_INT].S2Q03
+```
+
+Set `RESPONDENT_AGE` to
+
+```csharp
 HHROSTER[(int)RESPONDENT_INT].S2Q04
 ```
 
-For list names:
+For the list-backed roster in this example, set `RESPONDENT_NAME` to
 
 ```csharp
 S2Q01[(int)RESPONDENT_INT - 1].Item2
 ```
 
-### Key syntax differences
-
-When bound to roster (with filtering capability):
+When bound directly to the list question, use this expression for `RESPONDENT_NAME` instead.
 
 ```csharp
-// Get the selected rowcode
-RESPONDENT[0] -> RESPONDENT_INT
-
-// Access roster fields
-HHROSTER[(int)RESPONDENT_INT].S2Q03 -> RESPONDENT_SEX
-HHROSTER[(int)RESPONDENT_INT].S2Q04 -> RESPONDENT_AGE
-
-// Access list names (note the -1 adjustment)
-S2Q01[(int)RESPONDENT_INT - 1].Item2 -> RESPONDENT_NAME
-```
-
-When bound to list question (no filtering):
-
-```csharp
-// Direct access
-S2Q01[RESPONDENT-1].Item2 -> RESPONDENT_NAME
+S2Q01[RESPONDENT-1].Item2
 ```
 
 Important notes:

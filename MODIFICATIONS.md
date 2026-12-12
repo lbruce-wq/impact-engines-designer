@@ -67,3 +67,7 @@ The small-context engine stress tests omit the product guides to preserve their 
 Renamed the visible product to Survey Solutions AI Plugin, matching the product-title treatment at https://surveysolutions.impactengines.ai/. Updated extension/localised labels, page titles, onboarding, notifications, assistant identity, package name/version and archive name. Existing Impact Engines artwork, copyright attribution, storage keys and repository URL are retained. The internal cache routing key stays stable; the revised assistant identity naturally changes the cached prefix once. Version 0.1.1.
 
 The release is labelled Beta throughout the active UI, privacy copy and documentation. Terms of use links point to the same Survey Solutions AI User Agreement used by the hosted assistant; open-source notices remain separate.
+
+## 12 December 2026 · 0.1.2
+
+Updated the embedded Survey Solutions guide to match the standalone revision. Clarified upload formats and separated roster expressions from destination variable names.

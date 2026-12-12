@@ -27,7 +27,7 @@ export default defineConfig({
     default_locale: 'en',
     minimum_chrome_version: '125',
     homepage_url: 'https://impactengines.ai/',
-    version_name: '0.1.1 Beta',
+    version_name: '0.1.2 Beta',
     host_permissions: ['<all_urls>'],
     ...permissionLists(productPermissions ? 'product' : 'autorun'),
     action: { default_icon: 'icon-32.png', default_title: '__MSG_actionTitle__' },

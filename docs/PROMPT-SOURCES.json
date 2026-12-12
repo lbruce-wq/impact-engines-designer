@@ -9,7 +9,8 @@
     "file": "src/designer/survey-solutions-master.md",
     "source": "https://github.com/lbruce-wq/survey-solutions-ai-agent-prompt",
     "license": "MIT",
-    "sha256": "a38146225367f053284434cd435eeef051b0eeb37504aa84ff964ae96136ba84"
+    "sha256": "e8a4cdda2828cb1def1a05392c156d40e8b4d36a732a0601b82e615925a5383b",
+    "revision": "2026-12-12"
   },
   "upstream": {
     "repository": "https://github.com/nanobrowser/nanobrowser",

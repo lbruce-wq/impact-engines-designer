@@ -1,6 +1,6 @@
 {
   "name": "survey-solutions-ai-plugin",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "description": "Survey Solutions AI Plugin — an Impact Engines beta assistant for Survey Solutions Designer",
   "license": "Apache-2.0",

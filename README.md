@@ -1,6 +1,6 @@
 # Survey Solutions AI Plugin
 
-**Beta · v0.1.1**
+**Beta · v0.1.2**
 
 Modified by Impact Engines, 19 November 2026. The original upstream README is retained in `docs/upstream-README.md`.
 
@@ -12,7 +12,7 @@ The extension uses your selected model provider and your logged-in browser. It c
 
 ## Install the beta
 
-1. Build from source below, or extract the supplied `survey-solutions-ai-plugin-0.1.1.zip`.
+1. Build from source below, or extract the supplied `survey-solutions-ai-plugin-0.1.2.zip`.
 2. In Chrome, open `chrome://extensions` and enable Developer mode. In Edge, use `edge://extensions`.
 3. Choose **Load unpacked** and select the `dist` folder, or the extracted ZIP folder containing `manifest.json`.
 4. In the welcome/settings page, connect a tool-capable model using your own provider key. Use a model with **64k or more context**. Keys are entered in the extension, not committed into the source.
